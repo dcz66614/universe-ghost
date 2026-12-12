@@ -1,0 +1,125 @@
+pandas==3.1.2
+  jinja2==3.1.6
+    markupsafe==3.0.4
+  numpy==2.5.5
+  pandas (already listed)
+  pyarrow==26.0.1
+  pytest==9.2.0
+    attrs==26.1.0
+    iniconfig==2.3.1
+    numpy (already listed)
+    packaging==26.4
+    pluggy==1.7.0
+    pygments==2.21.0
+    requests==2.34.2
+  python-dateutil==4.0.0
+    tzdata==2026.6
+  tzdata (already listed)
+duckdb==2.0.1
+  numpy==2.5.5
+  pandas==3.1.2
+    jinja2==3.1.6
+    numpy (already listed)
+    pandas (already listed)
+    pyarrow==26.0.1
+    pytest==9.2.0
+    python-dateutil==4.0.0
+    tzdata==2026.6
+  pyarrow (already listed)
+numpy==2.5.5
+pydantic==2.14.4
+  annotated-types==0.8.0
+  pydantic-core==2.50.5
+    typing-extensions==4.16.0
+  typing-extensions (already listed)
+  typing-inspection==0.4.5
+    typing-extensions (already listed)
+  tzdata==2026.6
+streamlit==1.68.0
+  altair==6.4.0
+    duckdb==2.0.1
+    jinja2==3.1.6
+    jsonschema==4.26.0
+    narwhals==2.31.0
+    numpy==2.5.5
+    packaging==26.4
+    pandas==3.1.2
+    pillow==13.0.0
+    pyarrow==26.0.1
+    pytest==9.2.0
+    typing-extensions==4.16.0
+  anyio==4.16.0
+    idna==3.22
+    typing-extensions (already listed)
+  click==8.5.1
+  itsdangerous==2.2.0
+  numpy (already listed)
+  packaging (already listed)
+  pandas (already listed)
+  pillow (already listed)
+  plotly==7.2.0
+    narwhals (already listed)
+    numpy (already listed)
+    packaging (already listed)
+    pandas (already listed)
+    pillow (already listed)
+    pyarrow (already listed)
+    pytest (already listed)
+    requests==2.34.2
+  protobuf==7.37.0
+  pyarrow (already listed)
+  pydeck==0.9.4
+    jinja2 (already listed)
+    numpy (already listed)
+  python-multipart==0.0.34
+  requests (already listed)
+  starlette==1.10.0
+    anyio (already listed)
+    itsdangerous (already listed)
+    jinja2 (already listed)
+    python-multipart (already listed)
+    typing-extensions (already listed)
+  streamlit (already listed)
+  typing-extensions (already listed)
+  uvicorn==0.56.0
+    click (already listed)
+    h11==0.16.0
+    websockets==17.4
+  watchdog==7.1.1
+  websockets (already listed)
+plotly==7.2.0
+  narwhals==2.31.0
+    duckdb==2.0.1
+    narwhals (already listed)
+    packaging==26.4
+    pandas==3.1.2
+    pyarrow==26.0.1
+  numpy==2.5.5
+  packaging (already listed)
+  pandas (already listed)
+  pillow==13.0.0
+    packaging (already listed)
+    pyarrow (already listed)
+    pytest==9.2.0
+  pyarrow (already listed)
+  pytest (already listed)
+  requests==2.34.2
+    certifi==2026.11.20
+    charset-normalizer==3.5.3
+    idna==3.22
+    urllib3==2.8.0
+pytest==9.2.0
+  attrs==26.1.0
+  iniconfig==2.3.1
+  numpy==2.5.5
+  packaging==26.4
+  pluggy==1.7.0
+  pygments==2.21.0
+  requests==2.34.2
+    certifi==2026.11.20
+    charset-normalizer==3.5.3
+    idna==3.22
+    urllib3==2.8.0
+
+Total installed packages: 45
+Full pin list: requirements.lock (SHA-256 recorded in ENVIRONMENT.md).
