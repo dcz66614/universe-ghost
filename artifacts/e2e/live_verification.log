@@ -1,0 +1,16 @@
+[03:03:25] curl http://127.0.0.1:8501 -> HTTP 200
+[03:03:28] app page loaded, title found: True
+[03:03:31] screenshot saved: 01_initial.png
+[03:03:32] demo loaded, checks shown: True
+[03:03:34] screenshot saved: 02_import_status.png
+[03:03:36] analysis ran, status shown: True
+[03:03:36] core metrics shown: True
+[03:03:41] screenshot saved: 03_metrics.png
+[03:03:42] screenshot saved: 04_wealth_curve.png
+[03:03:44] screenshot saved: 05_timeline.png
+[03:03:46] screenshot saved: 06_waterfall.png
+[03:03:47] screenshot saved: 07_export.png
+[03:03:47] browser requests total=135 external=0
+[03:03:47] socket monitor samples=50 external_ips=[]
+[03:03:47] console messages=0 js_exceptions=0
+[03:03:47] LIVE VERIFICATION PASSED

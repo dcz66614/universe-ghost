@@ -1,0 +1,56 @@
+perf gate: 500 securities x 10y daily, seed=20261211
+host: Linux-7.0.0-56-generic-x86_64-with-glibc2.39 / x86_64 / AMD EPYC 9D25 126-Core Processor / 4 cpus / MemTotal 7.8 GiB / python 3.12.3
+window: [2016-01-04, 2026-01-01) snapshot=2025-06-02 policy=strict
+dataset: 2608 trading days, 1304000 return rows, 737 membership rows
+dataset sha256: membership=82fe78cc7ab44e9b... returns=f6b6e148c642189a...
+generate (write CSVs): 2.53s
+stage load_inputs: 34.77s (events=737, panel rows=1304000)
+--- load_inputs profile (top 12 by cumulative time) ---
+         45670836 function calls in 34.772 seconds
+
+   Ordered by: cumulative time
+   List reduced from 87 to 12 due to restriction <12>
+
+   ncalls  tottime  percall  cumtime  percall filename:lineno(function)
+        1    0.133    0.133   34.772   34.772 /home/hatch/workspace/p046-establishment-t012/src/universe_ghost/io/csv_loader.py:547(load_inputs)
+        1    3.067    3.067   34.619   34.619 /home/hatch/workspace/p046-establishment-t012/src/universe_ghost/io/csv_loader.py:432(load_returns_csv)
+  1304738    0.655    0.000   16.626    0.000 /home/hatch/workspace/p046-establishment/.venv/lib/python3.12/site-packages/pydantic/main.py:748(model_validate)
+  1304738    3.757    0.000   15.970    0.000 {method 'validate_python' of 'pydantic_core._pydantic_core.SchemaValidator' objects}
+        2    4.103    2.052   14.701    7.351 /home/hatch/workspace/p046-establishment-t012/src/universe_ghost/io/csv_loader.py:318(_iter_csv_rows)
+  1304916    5.942    0.000    9.340    0.000 /home/hatch/workspace/p046-establishment-t012/src/universe_ghost/domain/models.py:40(_parse_iso_date)
+  1304739    5.418    0.000    7.344    0.000 /usr/lib/python3.12/csv.py:112(__next__)
+  1304000    1.109    0.000    1.713    0.000 /home/hatch/workspace/p046-establishment-t012/src/universe_ghost/domain/models.py:159(_check_total_return)
+  5219664    1.558    0.000    1.558    0.000 /home/hatch/workspace/p046-establishment-t012/src/universe_ghost/domain/models.py:51(<genexpr>)
+  1304737    0.456    0.000    1.278    0.000 {built-in method builtins.all}
+  1304737    0.726    0.000    1.159    0.000 /home/hatch/workspace/p046-establishment-t012/src/universe_ghost/domain/models.py:76(_non_empty_symbol)
+  1304918    1.041    0.000    1.041    0.000 {method 'match' of 're.Pattern' objects}
+--- end load profile ---
+stage run_analysis: 16.76s (status=READY, days=2608, cagr_gap_pp=0.2288, static_cagr=0.109748, pit_cagr=0.107460)
+--- run_analysis profile (top 12 by cumulative time) ---
+         33609121 function calls (33609119 primitive calls) in 16.743 seconds
+
+   Ordered by: cumulative time
+   List reduced from 71 to 12 due to restriction <12>
+
+   ncalls  tottime  percall  cumtime  percall filename:lineno(function)
+        1    0.038    0.038   16.762   16.762 /home/hatch/workspace/p046-establishment-t012/app.py:193(run_analysis)
+        1    0.193    0.193   15.728   15.728 /home/hatch/workspace/p046-establishment-t012/src/universe_ghost/core/portfolio.py:654(analyse_static_vs_pit)
+     3021    0.525    0.000    7.621    0.003 /home/hatch/workspace/p046-establishment-t012/src/universe_ghost/core/membership.py:150(universe_at)
+     3021    3.040    0.001    6.910    0.002 /home/hatch/workspace/p046-establishment-t012/src/universe_ghost/core/membership.py:86(_index_intervals)
+        1    3.534    3.534    6.720    6.720 /home/hatch/workspace/p046-establishment-t012/src/universe_ghost/core/portfolio.py:141(_normalise_returns)
+  1511003    0.639    0.000    2.016    0.000 {method 'sort' of 'list' objects}
+        2    0.540    0.270    1.900    0.950 /home/hatch/workspace/p046-establishment-t012/src/universe_ghost/core/portfolio.py:328(_calculate_series)
+  1304000    0.920    0.000    1.488    0.000 /home/hatch/workspace/p046-establishment-t012/src/universe_ghost/core/portfolio.py:103(_check_return_value)
+  1685718    0.623    0.000    1.376    0.000 /home/hatch/workspace/p046-establishment-t012/src/universe_ghost/core/membership.py:130(<lambda>)
+  8751002    1.067    0.000    1.067    0.000 {built-in method builtins.isinstance}
+  1948206    1.000    0.000    1.000    0.000 /home/hatch/workspace/p046-establishment-t012/src/universe_ghost/core/portfolio.py:345(<genexpr>)
+        1    0.012    0.012    0.955    0.955 /home/hatch/workspace/p046-establishment-t012/src/universe_ghost/core/membership.py:197(build_membership_timeline)
+--- end analysis profile ---
+stage export_bytes: 0.21s (report=2629 B, returns_csv=13867313 B, changes_csv=26302 B)
+TOTAL (load+analyse+export): 51.75s (wall incl. dataset generation: 54.36s)
+peak RSS (self): 1639 MiB
+gate: FAIL (51.75s <= 10s)
+determinism run 1: report_hash=ca700f35e2d69ea09f63f1155496355b0cedf376e5142abbd17b64b582db1e8d
+determinism run 2: report_hash=ca700f35e2d69ea09f63f1155496355b0cedf376e5142abbd17b64b582db1e8d
+determinism run 3: report_hash=ca700f35e2d69ea09f63f1155496355b0cedf376e5142abbd17b64b582db1e8d
+determinism: PASS (3 runs, identical hashes)

@@ -1,0 +1,250 @@
+Skip to main content
+Configuration
+1. Data import
+
+Load synthetic demo (40 securities)
+
+universe_membership.csv
+
+upload
+
+Upload
+
+200MB per file • CSV
+
+returns.csv
+
+upload
+
+Upload
+
+200MB per file • CSV
+
+manifest.json (optional)
+
+upload
+
+Upload
+
+200MB per file • JSON
+
+Load uploaded files
+
+2. Analysis settings
+Analysis settings
+
+Start date (inclusive)
+
+2020
+/
+01
+/
+01
+
+End date (exclusive)
+
+2022
+/
+01
+/
+01
+
+Static snapshot date (must lie inside the window)
+
+2021
+/
+12
+/
+31
+
+Missing-data policy
+
+strict (default) — any missing member-day makes the analysis INCOMPLETE
+
+exclude_missing — exclude missing member-days and mark PARTIAL_COVERAGE
+
+Return basis: total_return · Currency: USD · Annualisation assumption: 252 trading days per year · Weighting: daily_equal_weight_rebalanced.
+
+Deploy
+UniverseGhost — historical universe audit
+
+Rebuild the historical investable universe from membership intervals, compare the static snapshot pool with the point-in-time pool under the same equal-weight daily rebalanced rule, and audit the survivor-bias difference. All data stays local; nothing is uploaded anywhere.
+
+Data import and input checks
+
+Source: synthetic demo (40 securities)
+
+Membership rows
+
+74
+
+Returns rows
+
+15606
+
+Securities
+
+40
+
+Returns range
+
+2020-01-01 to 2021-12-31
+
+SHA-256 (first 12 hex chars): membership 34fafcf32675, returns 0444a1addf5d, manifest e155579545c5.
+
+Input checks passed: dates parse, events pair, no overlapping intervals, 50 membership intervals.
+
+DELISTING_RETURN_NOT_VERIFIED: the manifest does not prove delisting returns are complete (declared: 'unknown'); results must not be described as complete unbiased returns.
+
+Run analysis
+
+Results
+
+Analysis status: INCOMPLETE
+
+INCOMPLETE: under the strict missing-data policy, member-days without a return make this analysis incomplete. The figures below are the eligible-member arithmetic only and must not be presented as a completeness-passed conclusion; missing returns were never replaced by 0.
+
+DELISTING_RETURN_NOT_VERIFIED: the completeness of delisting returns is not verified (no manifest was supplied, or it declares delisting_returns_included as unknown). The results must not be described as complete unbiased returns.
+
+Core metrics
+
+Static pool CAGR
+
+5.7526%
+
+PIT pool CAGR
+
+7.8796%
+
+CAGR gap (pp)
+
+-2.1271 pp
+
+Terminal wealth ratio (static / PIT − 1)
+
+-4.0487%
+
+Data coverage
+
+96.27%
+
+Analysis status
+
+INCOMPLETE
+
+Annualisation assumption: 252 trading days per year.
+
+Analysis status is INCOMPLETE: the figures above are the eligible-member arithmetic only and must not be read as a completeness-passed conclusion.
+
+DELISTING_RETURN_NOT_VERIFIED: the manifest does not prove delisting returns are complete; do not describe these results as complete unbiased returns.
+
+Cumulative wealth
+
+Wealth scale
+
+Absolute wealth
+
+Normalised to 1.0 at start
+
+Jan 2020
+Apr 2020
+Jul 2020
+Oct 2020
+Jan 2021
+Apr 2021
+Jul 2021
+Oct 2021
+1
+1.05
+1.1
+1.15
+Pool
+static pool wealth
+pit pool wealth
+Cumulative wealth
+Date
+Cumulative wealth
+Membership timeline and entry/exit table
+0
+10B
+20B
+30B
+40B
+50B
+60B
+SYN40
+SYN37
+SYN34
+SYN31
+SYN28
+SYN25
+SYN22
+SYN19
+SYN16
+SYN13
+SYN10
+SYN07
+SYN04
+SYN01
+Event
+membership
+ADD
+REENTRY
+REMOVE
+DELIST
+Membership timeline
+Date
+Symbol
+
+From date
+
+yyyy
+/
+mm
+/
+dd
+
+To date
+
+yyyy
+/
+mm
+/
+dd
+
+Symbol
+
+Event type
+
+Log-wealth-gap waterfall
+2,019.5
+2020
+2,020.5
+2021
+2,021.5
+−0.04
+−0.03
+−0.02
+−0.01
+0
+Contribution
+年度对数财富差贡献 D_y
+总对数财富差 D
+Log-wealth-gap waterfall
+Year
+对数财富差贡献 D_y
+总对数财富差 D = -0.041329；相对终值财富差 W_static/W_PIT - 1 = -0.040487。注：本图显示年度对数财富差贡献 D_y，不是 CAGR 百分点分解。
+
+年度瀑布图显示对数财富差贡献 D_y，不是 CAGR 百分点分解。
+
+年度瀑布图显示对数财富差贡献 D_y，不是 CAGR 百分点分解。
+
+Export
+
+Report hash (SHA-256 of canonical JSON): fed4b4352fe8a14a797f0c06ec6cc69489db867986b764bbcd5c2eab3ab81f6c
+
+Download analysis_report.json
+
+Download portfolio_returns.csv
+
+Download membership_changes.csv

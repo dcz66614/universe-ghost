@@ -1,0 +1,18 @@
+{
+  "http_status": 200,
+  "port": 8501,
+  "address": "127.0.0.1",
+  "n_browser_requests_total": 135,
+  "n_browser_requests_external": 0,
+  "external_request_urls": [],
+  "n_console_messages": 0,
+  "n_js_exceptions": 0,
+  "socket_monitor": {
+    "samples": 50,
+    "external_remote_ips": [],
+    "loopback_remote_ips": [
+      "127.0.0.1"
+    ],
+    "external_socket_owners": []
+  }
+}

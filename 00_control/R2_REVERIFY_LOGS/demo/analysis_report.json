@@ -1,0 +1,3707 @@
+{
+  "analysis_status": "INCOMPLETE",
+  "analysis_window": {
+    "end_date": "2022-01-01",
+    "start_date": "2020-01-01"
+  },
+  "annual_log_wealth_gap": {
+    "2020": -0.031196891589907832,
+    "2021": -0.00047206265523174406
+  },
+  "assumptions": {
+    "annualisation_days": 252,
+    "currency": "USD",
+    "formula": "wealth = prod(1 + r_t); cumulative = wealth - 1; CAGR = wealth ** (252 / N) - 1; annual log-wealth gap D_y = sum_t in y (ln(1 + r_static,t) - ln(1 + r_pit,t))",
+    "missing_policy": "strict",
+    "note": "Diagnosis under the stated assumptions, not a correction of true strategy returns.",
+    "return_basis": "total_return",
+    "transaction_costs": "none modelled",
+    "weighting": "daily_equal_weight_rebalanced"
+  },
+  "cagr_gap": {
+    "cagr_gap_pp": -1.633663988433809,
+    "cumulative_return_gap_pp": -3.6486942232330843,
+    "wealth_ratio_minus_one": -0.031172744852448586
+  },
+  "coverage_summary": {
+    "mean_coverage": 0.9537851239669421,
+    "missing_detail": [
+      {
+        "date": "2020-01-01",
+        "missing": [
+          "SYN21",
+          "SYN22",
+          "SYN23",
+          "SYN24",
+          "SYN39",
+          "SYN40"
+        ],
+        "pool": "static"
+      },
+      {
+        "date": "2020-01-02",
+        "missing": [
+          "SYN21",
+          "SYN22",
+          "SYN23",
+          "SYN24",
+          "SYN39",
+          "SYN40"
+        ],
+        "pool": "static"
+      },
+      {
+        "date": "2020-01-03",
+        "missing": [
+          "SYN21",
+          "SYN22",
+          "SYN23",
+          "SYN24",
+          "SYN39",
+          "SYN40"
+        ],
+        "pool": "static"
+      },
+      {
+        "date": "2020-01-06",
+        "missing": [
+          "SYN21",
+          "SYN22",
+          "SYN23",
+          "SYN24",
+          "SYN39",
+          "SYN40"
+        ],
+        "pool": "static"
+      },
+      {
+        "date": "2020-01-07",
+        "missing": [
+          "SYN21",
+          "SYN22",
+          "SYN23",
+          "SYN24",
+          "SYN39",
+          "SYN40"
+        ],
+        "pool": "static"
+      },
+      {
+        "date": "2020-01-08",
+        "missing": [
+          "SYN21",
+          "SYN22",
+          "SYN23",
+          "SYN24",
+          "SYN39",
+          "SYN40"
+        ],
+        "pool": "static"
+      },
+      {
+        "date": "2020-01-09",
+        "missing": [
+          "SYN21",
+          "SYN22",
+          "SYN23",
+          "SYN24",
+          "SYN39",
+          "SYN40"
+        ],
+        "pool": "static"
+      },
+      {
+        "date": "2020-01-10",
+        "missing": [
+          "SYN21",
+          "SYN22",
+          "SYN23",
+          "SYN24",
+          "SYN39",
+          "SYN40"
+        ],
+        "pool": "static"
+      },
+      {
+        "date": "2020-01-13",
+        "missing": [
+          "SYN21",
+          "SYN22",
+          "SYN23",
+          "SYN24",
+          "SYN39",
+          "SYN40"
+        ],
+        "pool": "static"
+      },
+      {
+        "date": "2020-01-14",
+        "missing": [
+          "SYN21",
+          "SYN22",
+          "SYN23",
+          "SYN24",
+          "SYN39",
+          "SYN40"
+        ],
+        "pool": "static"
+      },
+      {
+        "date": "2020-01-15",
+        "missing": [
+          "SYN21",
+          "SYN22",
+          "SYN23",
+          "SYN24",
+          "SYN39",
+          "SYN40"
+        ],
+        "pool": "static"
+      },
+      {
+        "date": "2020-01-16",
+        "missing": [
+          "SYN21",
+          "SYN22",
+          "SYN23",
+          "SYN24",
+          "SYN39",
+          "SYN40"
+        ],
+        "pool": "static"
+      },
+      {
+        "date": "2020-01-17",
+        "missing": [
+          "SYN21",
+          "SYN22",
+          "SYN23",
+          "SYN24",
+          "SYN39",
+          "SYN40"
+        ],
+        "pool": "static"
+      },
+      {
+        "date": "2020-01-20",
+        "missing": [
+          "SYN21",
+          "SYN22",
+          "SYN23",
+          "SYN24",
+          "SYN39",
+          "SYN40"
+        ],
+        "pool": "static"
+      },
+      {
+        "date": "2020-01-21",
+        "missing": [
+          "SYN21",
+          "SYN22",
+          "SYN23",
+          "SYN24",
+          "SYN39",
+          "SYN40"
+        ],
+        "pool": "static"
+      },
+      {
+        "date": "2020-01-22",
+        "missing": [
+          "SYN21",
+          "SYN22",
+          "SYN23",
+          "SYN24",
+          "SYN39",
+          "SYN40"
+        ],
+        "pool": "static"
+      },
+      {
+        "date": "2020-01-23",
+        "missing": [
+          "SYN21",
+          "SYN22",
+          "SYN23",
+          "SYN24",
+          "SYN39",
+          "SYN40"
+        ],
+        "pool": "static"
+      },
+      {
+        "date": "2020-01-24",
+        "missing": [
+          "SYN21",
+          "SYN22",
+          "SYN23",
+          "SYN24",
+          "SYN39",
+          "SYN40"
+        ],
+        "pool": "static"
+      },
+      {
+        "date": "2020-01-27",
+        "missing": [
+          "SYN21",
+          "SYN22",
+          "SYN23",
+          "SYN24",
+          "SYN39",
+          "SYN40"
+        ],
+        "pool": "static"
+      },
+      {
+        "date": "2020-01-28",
+        "missing": [
+          "SYN21",
+          "SYN22",
+          "SYN23",
+          "SYN24",
+          "SYN39",
+          "SYN40"
+        ],
+        "pool": "static"
+      },
+      {
+        "date": "2020-01-29",
+        "missing": [
+          "SYN21",
+          "SYN22",
+          "SYN23",
+          "SYN24",
+          "SYN39",
+          "SYN40"
+        ],
+        "pool": "static"
+      },
+      {
+        "date": "2020-01-30",
+        "missing": [
+          "SYN21",
+          "SYN22",
+          "SYN23",
+          "SYN24",
+          "SYN39",
+          "SYN40"
+        ],
+        "pool": "static"
+      },
+      {
+        "date": "2020-01-31",
+        "missing": [
+          "SYN21",
+          "SYN22",
+          "SYN23",
+          "SYN24",
+          "SYN39",
+          "SYN40"
+        ],
+        "pool": "static"
+      },
+      {
+        "date": "2020-02-03",
+        "missing": [
+          "SYN21",
+          "SYN22",
+          "SYN23",
+          "SYN24"
+        ],
+        "pool": "static"
+      },
+      {
+        "date": "2020-02-04",
+        "missing": [
+          "SYN21",
+          "SYN22",
+          "SYN23",
+          "SYN24"
+        ],
+        "pool": "static"
+      },
+      {
+        "date": "2020-02-05",
+        "missing": [
+          "SYN21",
+          "SYN22",
+          "SYN23",
+          "SYN24"
+        ],
+        "pool": "static"
+      },
+      {
+        "date": "2020-02-06",
+        "missing": [
+          "SYN21",
+          "SYN22",
+          "SYN23",
+          "SYN24"
+        ],
+        "pool": "static"
+      },
+      {
+        "date": "2020-02-07",
+        "missing": [
+          "SYN21",
+          "SYN22",
+          "SYN23",
+          "SYN24"
+        ],
+        "pool": "static"
+      },
+      {
+        "date": "2020-02-10",
+        "missing": [
+          "SYN21",
+          "SYN22",
+          "SYN23",
+          "SYN24"
+        ],
+        "pool": "static"
+      },
+      {
+        "date": "2020-02-11",
+        "missing": [
+          "SYN21",
+          "SYN22",
+          "SYN23",
+          "SYN24"
+        ],
+        "pool": "static"
+      },
+      {
+        "date": "2020-02-12",
+        "missing": [
+          "SYN21",
+          "SYN22",
+          "SYN23",
+          "SYN24"
+        ],
+        "pool": "static"
+      },
+      {
+        "date": "2020-02-13",
+        "missing": [
+          "SYN21",
+          "SYN22",
+          "SYN23",
+          "SYN24"
+        ],
+        "pool": "static"
+      },
+      {
+        "date": "2020-02-14",
+        "missing": [
+          "SYN21",
+          "SYN22",
+          "SYN23",
+          "SYN24"
+        ],
+        "pool": "static"
+      },
+      {
+        "date": "2020-02-17",
+        "missing": [
+          "SYN21",
+          "SYN22",
+          "SYN23",
+          "SYN24"
+        ],
+        "pool": "static"
+      },
+      {
+        "date": "2020-02-18",
+        "missing": [
+          "SYN21",
+          "SYN22",
+          "SYN23",
+          "SYN24"
+        ],
+        "pool": "static"
+      },
+      {
+        "date": "2020-02-19",
+        "missing": [
+          "SYN21",
+          "SYN22",
+          "SYN23",
+          "SYN24"
+        ],
+        "pool": "static"
+      },
+      {
+        "date": "2020-02-20",
+        "missing": [
+          "SYN21",
+          "SYN22",
+          "SYN23",
+          "SYN24"
+        ],
+        "pool": "static"
+      },
+      {
+        "date": "2020-02-21",
+        "missing": [
+          "SYN21",
+          "SYN22",
+          "SYN23",
+          "SYN24"
+        ],
+        "pool": "static"
+      },
+      {
+        "date": "2020-02-24",
+        "missing": [
+          "SYN21",
+          "SYN22",
+          "SYN23",
+          "SYN24"
+        ],
+        "pool": "static"
+      },
+      {
+        "date": "2020-02-25",
+        "missing": [
+          "SYN21",
+          "SYN22",
+          "SYN23",
+          "SYN24"
+        ],
+        "pool": "static"
+      },
+      {
+        "date": "2020-02-26",
+        "missing": [
+          "SYN21",
+          "SYN22",
+          "SYN23",
+          "SYN24"
+        ],
+        "pool": "static"
+      },
+      {
+        "date": "2020-02-27",
+        "missing": [
+          "SYN21",
+          "SYN22",
+          "SYN23",
+          "SYN24"
+        ],
+        "pool": "static"
+      },
+      {
+        "date": "2020-02-28",
+        "missing": [
+          "SYN21",
+          "SYN22",
+          "SYN23",
+          "SYN24"
+        ],
+        "pool": "static"
+      },
+      {
+        "date": "2020-03-02",
+        "missing": [
+          "SYN21",
+          "SYN22",
+          "SYN23",
+          "SYN24"
+        ],
+        "pool": "static"
+      },
+      {
+        "date": "2020-03-03",
+        "missing": [
+          "SYN21",
+          "SYN22",
+          "SYN23",
+          "SYN24"
+        ],
+        "pool": "static"
+      },
+      {
+        "date": "2020-03-04",
+        "missing": [
+          "SYN21",
+          "SYN22",
+          "SYN23",
+          "SYN24"
+        ],
+        "pool": "static"
+      },
+      {
+        "date": "2020-03-05",
+        "missing": [
+          "SYN21",
+          "SYN22",
+          "SYN23",
+          "SYN24"
+        ],
+        "pool": "static"
+      },
+      {
+        "date": "2020-03-06",
+        "missing": [
+          "SYN21",
+          "SYN22",
+          "SYN23",
+          "SYN24"
+        ],
+        "pool": "static"
+      },
+      {
+        "date": "2020-03-09",
+        "missing": [
+          "SYN21",
+          "SYN22",
+          "SYN23",
+          "SYN24"
+        ],
+        "pool": "static"
+      },
+      {
+        "date": "2020-03-10",
+        "missing": [
+          "SYN21",
+          "SYN22",
+          "SYN23",
+          "SYN24"
+        ],
+        "pool": "static"
+      },
+      {
+        "date": "2020-03-11",
+        "missing": [
+          "SYN21",
+          "SYN22",
+          "SYN23",
+          "SYN24"
+        ],
+        "pool": "static"
+      },
+      {
+        "date": "2020-03-12",
+        "missing": [
+          "SYN21",
+          "SYN22",
+          "SYN23",
+          "SYN24"
+        ],
+        "pool": "static"
+      },
+      {
+        "date": "2020-03-13",
+        "missing": [
+          "SYN21",
+          "SYN22",
+          "SYN23",
+          "SYN24"
+        ],
+        "pool": "static"
+      },
+      {
+        "date": "2020-03-16",
+        "missing": [
+          "SYN21",
+          "SYN22",
+          "SYN23",
+          "SYN24"
+        ],
+        "pool": "static"
+      },
+      {
+        "date": "2020-03-17",
+        "missing": [
+          "SYN21",
+          "SYN22",
+          "SYN23",
+          "SYN24"
+        ],
+        "pool": "static"
+      },
+      {
+        "date": "2020-03-18",
+        "missing": [
+          "SYN21",
+          "SYN22",
+          "SYN23",
+          "SYN24"
+        ],
+        "pool": "static"
+      },
+      {
+        "date": "2020-03-19",
+        "missing": [
+          "SYN21",
+          "SYN22",
+          "SYN23",
+          "SYN24"
+        ],
+        "pool": "static"
+      },
+      {
+        "date": "2020-03-20",
+        "missing": [
+          "SYN21",
+          "SYN22",
+          "SYN23",
+          "SYN24"
+        ],
+        "pool": "static"
+      },
+      {
+        "date": "2020-03-23",
+        "missing": [
+          "SYN21",
+          "SYN22",
+          "SYN23",
+          "SYN24"
+        ],
+        "pool": "static"
+      },
+      {
+        "date": "2020-03-24",
+        "missing": [
+          "SYN21",
+          "SYN22",
+          "SYN23",
+          "SYN24"
+        ],
+        "pool": "static"
+      },
+      {
+        "date": "2020-03-25",
+        "missing": [
+          "SYN21",
+          "SYN22",
+          "SYN23",
+          "SYN24"
+        ],
+        "pool": "static"
+      },
+      {
+        "date": "2020-03-26",
+        "missing": [
+          "SYN21",
+          "SYN22",
+          "SYN23",
+          "SYN24"
+        ],
+        "pool": "static"
+      },
+      {
+        "date": "2020-03-27",
+        "missing": [
+          "SYN21",
+          "SYN22",
+          "SYN23",
+          "SYN24"
+        ],
+        "pool": "static"
+      },
+      {
+        "date": "2020-03-30",
+        "missing": [
+          "SYN21",
+          "SYN22",
+          "SYN23",
+          "SYN24"
+        ],
+        "pool": "static"
+      },
+      {
+        "date": "2020-03-31",
+        "missing": [
+          "SYN21",
+          "SYN22",
+          "SYN23",
+          "SYN24"
+        ],
+        "pool": "static"
+      },
+      {
+        "date": "2020-04-01",
+        "missing": [
+          "SYN21",
+          "SYN22",
+          "SYN23",
+          "SYN24",
+          "SYN29",
+          "SYN30",
+          "SYN31",
+          "SYN32"
+        ],
+        "pool": "static"
+      },
+      {
+        "date": "2020-04-02",
+        "missing": [
+          "SYN21",
+          "SYN22",
+          "SYN23",
+          "SYN24",
+          "SYN29",
+          "SYN30",
+          "SYN31",
+          "SYN32"
+        ],
+        "pool": "static"
+      },
+      {
+        "date": "2020-04-03",
+        "missing": [
+          "SYN21",
+          "SYN22",
+          "SYN23",
+          "SYN24",
+          "SYN29",
+          "SYN30",
+          "SYN31",
+          "SYN32"
+        ],
+        "pool": "static"
+      },
+      {
+        "date": "2020-04-06",
+        "missing": [
+          "SYN21",
+          "SYN22",
+          "SYN23",
+          "SYN24",
+          "SYN29",
+          "SYN30",
+          "SYN31",
+          "SYN32"
+        ],
+        "pool": "static"
+      },
+      {
+        "date": "2020-04-07",
+        "missing": [
+          "SYN21",
+          "SYN22",
+          "SYN23",
+          "SYN24",
+          "SYN29",
+          "SYN30",
+          "SYN31",
+          "SYN32"
+        ],
+        "pool": "static"
+      },
+      {
+        "date": "2020-04-08",
+        "missing": [
+          "SYN21",
+          "SYN22",
+          "SYN23",
+          "SYN24",
+          "SYN29",
+          "SYN30",
+          "SYN31",
+          "SYN32"
+        ],
+        "pool": "static"
+      },
+      {
+        "date": "2020-04-09",
+        "missing": [
+          "SYN21",
+          "SYN22",
+          "SYN23",
+          "SYN24",
+          "SYN29",
+          "SYN30",
+          "SYN31",
+          "SYN32"
+        ],
+        "pool": "static"
+      },
+      {
+        "date": "2020-04-10",
+        "missing": [
+          "SYN21",
+          "SYN22",
+          "SYN23",
+          "SYN24",
+          "SYN29",
+          "SYN30",
+          "SYN31",
+          "SYN32"
+        ],
+        "pool": "static"
+      },
+      {
+        "date": "2020-04-13",
+        "missing": [
+          "SYN21",
+          "SYN22",
+          "SYN23",
+          "SYN24",
+          "SYN29",
+          "SYN30",
+          "SYN31",
+          "SYN32"
+        ],
+        "pool": "static"
+      },
+      {
+        "date": "2020-04-14",
+        "missing": [
+          "SYN21",
+          "SYN22",
+          "SYN23",
+          "SYN24",
+          "SYN29",
+          "SYN30",
+          "SYN31",
+          "SYN32"
+        ],
+        "pool": "static"
+      },
+      {
+        "date": "2020-04-15",
+        "missing": [
+          "SYN21",
+          "SYN22",
+          "SYN23",
+          "SYN24",
+          "SYN29",
+          "SYN30",
+          "SYN31",
+          "SYN32"
+        ],
+        "pool": "static"
+      },
+      {
+        "date": "2020-04-16",
+        "missing": [
+          "SYN21",
+          "SYN22",
+          "SYN23",
+          "SYN24",
+          "SYN29",
+          "SYN30",
+          "SYN31",
+          "SYN32"
+        ],
+        "pool": "static"
+      },
+      {
+        "date": "2020-04-17",
+        "missing": [
+          "SYN21",
+          "SYN22",
+          "SYN23",
+          "SYN24",
+          "SYN29",
+          "SYN30",
+          "SYN31",
+          "SYN32"
+        ],
+        "pool": "static"
+      },
+      {
+        "date": "2020-04-20",
+        "missing": [
+          "SYN21",
+          "SYN22",
+          "SYN23",
+          "SYN24",
+          "SYN29",
+          "SYN30",
+          "SYN31",
+          "SYN32"
+        ],
+        "pool": "static"
+      },
+      {
+        "date": "2020-04-21",
+        "missing": [
+          "SYN21",
+          "SYN22",
+          "SYN23",
+          "SYN24",
+          "SYN29",
+          "SYN30",
+          "SYN31",
+          "SYN32"
+        ],
+        "pool": "static"
+      },
+      {
+        "date": "2020-04-22",
+        "missing": [
+          "SYN21",
+          "SYN22",
+          "SYN23",
+          "SYN24",
+          "SYN29",
+          "SYN30",
+          "SYN31",
+          "SYN32"
+        ],
+        "pool": "static"
+      },
+      {
+        "date": "2020-04-23",
+        "missing": [
+          "SYN21",
+          "SYN22",
+          "SYN23",
+          "SYN24",
+          "SYN29",
+          "SYN30",
+          "SYN31",
+          "SYN32"
+        ],
+        "pool": "static"
+      },
+      {
+        "date": "2020-04-24",
+        "missing": [
+          "SYN21",
+          "SYN22",
+          "SYN23",
+          "SYN24",
+          "SYN29",
+          "SYN30",
+          "SYN31",
+          "SYN32"
+        ],
+        "pool": "static"
+      },
+      {
+        "date": "2020-04-27",
+        "missing": [
+          "SYN21",
+          "SYN22",
+          "SYN23",
+          "SYN24",
+          "SYN29",
+          "SYN30",
+          "SYN31",
+          "SYN32"
+        ],
+        "pool": "static"
+      },
+      {
+        "date": "2020-04-28",
+        "missing": [
+          "SYN21",
+          "SYN22",
+          "SYN23",
+          "SYN24",
+          "SYN29",
+          "SYN30",
+          "SYN31",
+          "SYN32"
+        ],
+        "pool": "static"
+      },
+      {
+        "date": "2020-04-29",
+        "missing": [
+          "SYN21",
+          "SYN22",
+          "SYN23",
+          "SYN24",
+          "SYN29",
+          "SYN30",
+          "SYN31",
+          "SYN32"
+        ],
+        "pool": "static"
+      },
+      {
+        "date": "2020-04-30",
+        "missing": [
+          "SYN21",
+          "SYN22",
+          "SYN23",
+          "SYN24",
+          "SYN29",
+          "SYN30",
+          "SYN31",
+          "SYN32"
+        ],
+        "pool": "static"
+      },
+      {
+        "date": "2020-05-01",
+        "missing": [
+          "SYN21",
+          "SYN22",
+          "SYN23",
+          "SYN24",
+          "SYN29",
+          "SYN30",
+          "SYN31",
+          "SYN32"
+        ],
+        "pool": "static"
+      },
+      {
+        "date": "2020-05-04",
+        "missing": [
+          "SYN21",
+          "SYN22",
+          "SYN23",
+          "SYN24",
+          "SYN29",
+          "SYN30",
+          "SYN31",
+          "SYN32"
+        ],
+        "pool": "static"
+      },
+      {
+        "date": "2020-05-05",
+        "missing": [
+          "SYN21",
+          "SYN22",
+          "SYN23",
+          "SYN24",
+          "SYN29",
+          "SYN30",
+          "SYN31",
+          "SYN32"
+        ],
+        "pool": "static"
+      },
+      {
+        "date": "2020-05-06",
+        "missing": [
+          "SYN21",
+          "SYN22",
+          "SYN23",
+          "SYN24",
+          "SYN29",
+          "SYN30",
+          "SYN31",
+          "SYN32"
+        ],
+        "pool": "static"
+      },
+      {
+        "date": "2020-05-07",
+        "missing": [
+          "SYN21",
+          "SYN22",
+          "SYN23",
+          "SYN24",
+          "SYN29",
+          "SYN30",
+          "SYN31",
+          "SYN32"
+        ],
+        "pool": "static"
+      },
+      {
+        "date": "2020-05-08",
+        "missing": [
+          "SYN21",
+          "SYN22",
+          "SYN23",
+          "SYN24",
+          "SYN29",
+          "SYN30",
+          "SYN31",
+          "SYN32"
+        ],
+        "pool": "static"
+      },
+      {
+        "date": "2020-05-11",
+        "missing": [
+          "SYN21",
+          "SYN22",
+          "SYN23",
+          "SYN24",
+          "SYN29",
+          "SYN30",
+          "SYN31",
+          "SYN32"
+        ],
+        "pool": "static"
+      },
+      {
+        "date": "2020-05-12",
+        "missing": [
+          "SYN21",
+          "SYN22",
+          "SYN23",
+          "SYN24",
+          "SYN29",
+          "SYN30",
+          "SYN31",
+          "SYN32"
+        ],
+        "pool": "static"
+      },
+      {
+        "date": "2020-05-13",
+        "missing": [
+          "SYN21",
+          "SYN22",
+          "SYN23",
+          "SYN24",
+          "SYN29",
+          "SYN30",
+          "SYN31",
+          "SYN32"
+        ],
+        "pool": "static"
+      },
+      {
+        "date": "2020-05-14",
+        "missing": [
+          "SYN21",
+          "SYN22",
+          "SYN23",
+          "SYN24",
+          "SYN29",
+          "SYN30",
+          "SYN31",
+          "SYN32"
+        ],
+        "pool": "static"
+      },
+      {
+        "date": "2020-05-15",
+        "missing": [
+          "SYN21",
+          "SYN22",
+          "SYN23",
+          "SYN24",
+          "SYN29",
+          "SYN30",
+          "SYN31",
+          "SYN32"
+        ],
+        "pool": "static"
+      },
+      {
+        "date": "2020-05-18",
+        "missing": [
+          "SYN21",
+          "SYN22",
+          "SYN23",
+          "SYN24",
+          "SYN29",
+          "SYN30",
+          "SYN31",
+          "SYN32"
+        ],
+        "pool": "static"
+      },
+      {
+        "date": "2020-05-19",
+        "missing": [
+          "SYN21",
+          "SYN22",
+          "SYN23",
+          "SYN24",
+          "SYN29",
+          "SYN30",
+          "SYN31",
+          "SYN32"
+        ],
+        "pool": "static"
+      },
+      {
+        "date": "2020-05-20",
+        "missing": [
+          "SYN21",
+          "SYN22",
+          "SYN23",
+          "SYN24",
+          "SYN29",
+          "SYN30",
+          "SYN31",
+          "SYN32"
+        ],
+        "pool": "static"
+      },
+      {
+        "date": "2020-05-21",
+        "missing": [
+          "SYN21",
+          "SYN22",
+          "SYN23",
+          "SYN24",
+          "SYN29",
+          "SYN30",
+          "SYN31",
+          "SYN32"
+        ],
+        "pool": "static"
+      },
+      {
+        "date": "2020-05-22",
+        "missing": [
+          "SYN21",
+          "SYN22",
+          "SYN23",
+          "SYN24",
+          "SYN29",
+          "SYN30",
+          "SYN31",
+          "SYN32"
+        ],
+        "pool": "static"
+      },
+      {
+        "date": "2020-05-25",
+        "missing": [
+          "SYN21",
+          "SYN22",
+          "SYN23",
+          "SYN24",
+          "SYN29",
+          "SYN30",
+          "SYN31",
+          "SYN32"
+        ],
+        "pool": "static"
+      },
+      {
+        "date": "2020-05-26",
+        "missing": [
+          "SYN21",
+          "SYN22",
+          "SYN23",
+          "SYN24",
+          "SYN29",
+          "SYN30",
+          "SYN31",
+          "SYN32"
+        ],
+        "pool": "static"
+      },
+      {
+        "date": "2020-05-27",
+        "missing": [
+          "SYN21",
+          "SYN22",
+          "SYN23",
+          "SYN24",
+          "SYN29",
+          "SYN30",
+          "SYN31",
+          "SYN32"
+        ],
+        "pool": "static"
+      },
+      {
+        "date": "2020-05-28",
+        "missing": [
+          "SYN21",
+          "SYN22",
+          "SYN23",
+          "SYN24",
+          "SYN29",
+          "SYN30",
+          "SYN31",
+          "SYN32"
+        ],
+        "pool": "static"
+      },
+      {
+        "date": "2020-05-29",
+        "missing": [
+          "SYN21",
+          "SYN22",
+          "SYN23",
+          "SYN24",
+          "SYN29",
+          "SYN30",
+          "SYN31",
+          "SYN32"
+        ],
+        "pool": "static"
+      },
+      {
+        "date": "2020-06-01",
+        "missing": [
+          "SYN29",
+          "SYN30",
+          "SYN31",
+          "SYN32"
+        ],
+        "pool": "static"
+      },
+      {
+        "date": "2020-06-02",
+        "missing": [
+          "SYN29",
+          "SYN30",
+          "SYN31",
+          "SYN32"
+        ],
+        "pool": "static"
+      },
+      {
+        "date": "2020-06-03",
+        "missing": [
+          "SYN29",
+          "SYN30",
+          "SYN31",
+          "SYN32"
+        ],
+        "pool": "static"
+      },
+      {
+        "date": "2020-06-04",
+        "missing": [
+          "SYN29",
+          "SYN30",
+          "SYN31",
+          "SYN32"
+        ],
+        "pool": "static"
+      },
+      {
+        "date": "2020-06-05",
+        "missing": [
+          "SYN29",
+          "SYN30",
+          "SYN31",
+          "SYN32"
+        ],
+        "pool": "static"
+      },
+      {
+        "date": "2020-06-08",
+        "missing": [
+          "SYN29",
+          "SYN30",
+          "SYN31",
+          "SYN32"
+        ],
+        "pool": "static"
+      },
+      {
+        "date": "2020-06-09",
+        "missing": [
+          "SYN29",
+          "SYN30",
+          "SYN31",
+          "SYN32"
+        ],
+        "pool": "static"
+      },
+      {
+        "date": "2020-06-10",
+        "missing": [
+          "SYN29",
+          "SYN30",
+          "SYN31",
+          "SYN32"
+        ],
+        "pool": "static"
+      },
+      {
+        "date": "2020-06-11",
+        "missing": [
+          "SYN29",
+          "SYN30",
+          "SYN31",
+          "SYN32"
+        ],
+        "pool": "static"
+      },
+      {
+        "date": "2020-06-12",
+        "missing": [
+          "SYN29",
+          "SYN30",
+          "SYN31",
+          "SYN32"
+        ],
+        "pool": "static"
+      },
+      {
+        "date": "2020-06-15",
+        "missing": [
+          "SYN29",
+          "SYN30",
+          "SYN31",
+          "SYN32"
+        ],
+        "pool": "static"
+      },
+      {
+        "date": "2020-06-16",
+        "missing": [
+          "SYN29",
+          "SYN30",
+          "SYN31",
+          "SYN32"
+        ],
+        "pool": "static"
+      },
+      {
+        "date": "2020-06-17",
+        "missing": [
+          "SYN29",
+          "SYN30",
+          "SYN31",
+          "SYN32"
+        ],
+        "pool": "static"
+      },
+      {
+        "date": "2020-06-18",
+        "missing": [
+          "SYN29",
+          "SYN30",
+          "SYN31",
+          "SYN32"
+        ],
+        "pool": "static"
+      },
+      {
+        "date": "2020-06-19",
+        "missing": [
+          "SYN29",
+          "SYN30",
+          "SYN31",
+          "SYN32"
+        ],
+        "pool": "static"
+      },
+      {
+        "date": "2020-06-22",
+        "missing": [
+          "SYN29",
+          "SYN30",
+          "SYN31",
+          "SYN32"
+        ],
+        "pool": "static"
+      },
+      {
+        "date": "2020-06-23",
+        "missing": [
+          "SYN29",
+          "SYN30",
+          "SYN31",
+          "SYN32"
+        ],
+        "pool": "static"
+      },
+      {
+        "date": "2020-06-24",
+        "missing": [
+          "SYN29",
+          "SYN30",
+          "SYN31",
+          "SYN32"
+        ],
+        "pool": "static"
+      },
+      {
+        "date": "2020-06-25",
+        "missing": [
+          "SYN29",
+          "SYN30",
+          "SYN31",
+          "SYN32"
+        ],
+        "pool": "static"
+      },
+      {
+        "date": "2020-06-26",
+        "missing": [
+          "SYN29",
+          "SYN30",
+          "SYN31",
+          "SYN32"
+        ],
+        "pool": "static"
+      },
+      {
+        "date": "2020-06-29",
+        "missing": [
+          "SYN29",
+          "SYN30",
+          "SYN31",
+          "SYN32"
+        ],
+        "pool": "static"
+      },
+      {
+        "date": "2020-06-30",
+        "missing": [
+          "SYN29",
+          "SYN30",
+          "SYN31",
+          "SYN32"
+        ],
+        "pool": "static"
+      },
+      {
+        "date": "2020-07-01",
+        "missing": [
+          "SYN29",
+          "SYN30",
+          "SYN31",
+          "SYN32"
+        ],
+        "pool": "static"
+      },
+      {
+        "date": "2020-07-02",
+        "missing": [
+          "SYN29",
+          "SYN30",
+          "SYN31",
+          "SYN32"
+        ],
+        "pool": "static"
+      },
+      {
+        "date": "2020-07-03",
+        "missing": [
+          "SYN29",
+          "SYN30",
+          "SYN31",
+          "SYN32"
+        ],
+        "pool": "static"
+      },
+      {
+        "date": "2020-07-06",
+        "missing": [
+          "SYN29",
+          "SYN30",
+          "SYN31",
+          "SYN32"
+        ],
+        "pool": "static"
+      },
+      {
+        "date": "2020-07-07",
+        "missing": [
+          "SYN29",
+          "SYN30",
+          "SYN31",
+          "SYN32"
+        ],
+        "pool": "static"
+      },
+      {
+        "date": "2020-07-08",
+        "missing": [
+          "SYN29",
+          "SYN30",
+          "SYN31",
+          "SYN32"
+        ],
+        "pool": "static"
+      },
+      {
+        "date": "2020-07-09",
+        "missing": [
+          "SYN29",
+          "SYN30",
+          "SYN31",
+          "SYN32"
+        ],
+        "pool": "static"
+      },
+      {
+        "date": "2020-07-10",
+        "missing": [
+          "SYN29",
+          "SYN30",
+          "SYN31",
+          "SYN32"
+        ],
+        "pool": "static"
+      },
+      {
+        "date": "2020-07-13",
+        "missing": [
+          "SYN29",
+          "SYN30",
+          "SYN31",
+          "SYN32"
+        ],
+        "pool": "static"
+      },
+      {
+        "date": "2020-07-14",
+        "missing": [
+          "SYN29",
+          "SYN30",
+          "SYN31",
+          "SYN32"
+        ],
+        "pool": "static"
+      },
+      {
+        "date": "2020-07-15",
+        "missing": [
+          "SYN29",
+          "SYN30",
+          "SYN31",
+          "SYN32"
+        ],
+        "pool": "static"
+      },
+      {
+        "date": "2020-07-16",
+        "missing": [
+          "SYN29",
+          "SYN30",
+          "SYN31",
+          "SYN32"
+        ],
+        "pool": "static"
+      },
+      {
+        "date": "2020-07-17",
+        "missing": [
+          "SYN29",
+          "SYN30",
+          "SYN31",
+          "SYN32"
+        ],
+        "pool": "static"
+      },
+      {
+        "date": "2020-07-20",
+        "missing": [
+          "SYN29",
+          "SYN30",
+          "SYN31",
+          "SYN32"
+        ],
+        "pool": "static"
+      },
+      {
+        "date": "2020-07-21",
+        "missing": [
+          "SYN29",
+          "SYN30",
+          "SYN31",
+          "SYN32"
+        ],
+        "pool": "static"
+      },
+      {
+        "date": "2020-07-22",
+        "missing": [
+          "SYN29",
+          "SYN30",
+          "SYN31",
+          "SYN32"
+        ],
+        "pool": "static"
+      },
+      {
+        "date": "2020-07-23",
+        "missing": [
+          "SYN29",
+          "SYN30",
+          "SYN31",
+          "SYN32"
+        ],
+        "pool": "static"
+      },
+      {
+        "date": "2020-07-24",
+        "missing": [
+          "SYN29",
+          "SYN30",
+          "SYN31",
+          "SYN32"
+        ],
+        "pool": "static"
+      },
+      {
+        "date": "2020-07-27",
+        "missing": [
+          "SYN29",
+          "SYN30",
+          "SYN31",
+          "SYN32"
+        ],
+        "pool": "static"
+      },
+      {
+        "date": "2020-07-28",
+        "missing": [
+          "SYN29",
+          "SYN30",
+          "SYN31",
+          "SYN32"
+        ],
+        "pool": "static"
+      },
+      {
+        "date": "2020-07-29",
+        "missing": [
+          "SYN29",
+          "SYN30",
+          "SYN31",
+          "SYN32"
+        ],
+        "pool": "static"
+      },
+      {
+        "date": "2020-07-30",
+        "missing": [
+          "SYN29",
+          "SYN30",
+          "SYN31",
+          "SYN32"
+        ],
+        "pool": "static"
+      },
+      {
+        "date": "2020-07-31",
+        "missing": [
+          "SYN29",
+          "SYN30",
+          "SYN31",
+          "SYN32"
+        ],
+        "pool": "static"
+      },
+      {
+        "date": "2020-08-03",
+        "missing": [
+          "SYN29",
+          "SYN30",
+          "SYN31",
+          "SYN32"
+        ],
+        "pool": "static"
+      },
+      {
+        "date": "2020-08-04",
+        "missing": [
+          "SYN29",
+          "SYN30",
+          "SYN31",
+          "SYN32"
+        ],
+        "pool": "static"
+      },
+      {
+        "date": "2020-08-05",
+        "missing": [
+          "SYN29",
+          "SYN30",
+          "SYN31",
+          "SYN32"
+        ],
+        "pool": "static"
+      },
+      {
+        "date": "2020-08-06",
+        "missing": [
+          "SYN29",
+          "SYN30",
+          "SYN31",
+          "SYN32"
+        ],
+        "pool": "static"
+      },
+      {
+        "date": "2020-08-07",
+        "missing": [
+          "SYN29",
+          "SYN30",
+          "SYN31",
+          "SYN32"
+        ],
+        "pool": "static"
+      },
+      {
+        "date": "2020-08-10",
+        "missing": [
+          "SYN29",
+          "SYN30",
+          "SYN31",
+          "SYN32"
+        ],
+        "pool": "static"
+      },
+      {
+        "date": "2020-08-11",
+        "missing": [
+          "SYN29",
+          "SYN30",
+          "SYN31",
+          "SYN32"
+        ],
+        "pool": "static"
+      },
+      {
+        "date": "2020-08-12",
+        "missing": [
+          "SYN29",
+          "SYN30",
+          "SYN31",
+          "SYN32"
+        ],
+        "pool": "static"
+      },
+      {
+        "date": "2020-08-13",
+        "missing": [
+          "SYN29",
+          "SYN30",
+          "SYN31",
+          "SYN32"
+        ],
+        "pool": "static"
+      },
+      {
+        "date": "2020-08-14",
+        "missing": [
+          "SYN29",
+          "SYN30",
+          "SYN31",
+          "SYN32"
+        ],
+        "pool": "static"
+      },
+      {
+        "date": "2020-08-17",
+        "missing": [
+          "SYN29",
+          "SYN30",
+          "SYN31",
+          "SYN32"
+        ],
+        "pool": "static"
+      },
+      {
+        "date": "2020-08-18",
+        "missing": [
+          "SYN29",
+          "SYN30",
+          "SYN31",
+          "SYN32"
+        ],
+        "pool": "static"
+      },
+      {
+        "date": "2020-08-19",
+        "missing": [
+          "SYN29",
+          "SYN30",
+          "SYN31",
+          "SYN32"
+        ],
+        "pool": "static"
+      },
+      {
+        "date": "2020-08-20",
+        "missing": [
+          "SYN29",
+          "SYN30",
+          "SYN31",
+          "SYN32"
+        ],
+        "pool": "static"
+      },
+      {
+        "date": "2020-08-21",
+        "missing": [
+          "SYN29",
+          "SYN30",
+          "SYN31",
+          "SYN32"
+        ],
+        "pool": "static"
+      },
+      {
+        "date": "2020-08-24",
+        "missing": [
+          "SYN29",
+          "SYN30",
+          "SYN31",
+          "SYN32"
+        ],
+        "pool": "static"
+      },
+      {
+        "date": "2020-08-25",
+        "missing": [
+          "SYN29",
+          "SYN30",
+          "SYN31",
+          "SYN32"
+        ],
+        "pool": "static"
+      },
+      {
+        "date": "2020-08-26",
+        "missing": [
+          "SYN29",
+          "SYN30",
+          "SYN31",
+          "SYN32"
+        ],
+        "pool": "static"
+      },
+      {
+        "date": "2020-08-27",
+        "missing": [
+          "SYN29",
+          "SYN30",
+          "SYN31",
+          "SYN32"
+        ],
+        "pool": "static"
+      },
+      {
+        "date": "2020-08-28",
+        "missing": [
+          "SYN29",
+          "SYN30",
+          "SYN31",
+          "SYN32"
+        ],
+        "pool": "static"
+      },
+      {
+        "date": "2020-08-31",
+        "missing": [
+          "SYN29",
+          "SYN30",
+          "SYN31",
+          "SYN32"
+        ],
+        "pool": "static"
+      },
+      {
+        "date": "2020-09-01",
+        "missing": [
+          "SYN29",
+          "SYN30",
+          "SYN31",
+          "SYN32"
+        ],
+        "pool": "static"
+      },
+      {
+        "date": "2020-09-02",
+        "missing": [
+          "SYN29",
+          "SYN30",
+          "SYN31",
+          "SYN32"
+        ],
+        "pool": "static"
+      },
+      {
+        "date": "2020-09-03",
+        "missing": [
+          "SYN29",
+          "SYN30",
+          "SYN31",
+          "SYN32"
+        ],
+        "pool": "static"
+      },
+      {
+        "date": "2020-09-04",
+        "missing": [
+          "SYN29",
+          "SYN30",
+          "SYN31",
+          "SYN32"
+        ],
+        "pool": "static"
+      },
+      {
+        "date": "2020-09-07",
+        "missing": [
+          "SYN29",
+          "SYN30",
+          "SYN31",
+          "SYN32"
+        ],
+        "pool": "static"
+      },
+      {
+        "date": "2020-09-08",
+        "missing": [
+          "SYN29",
+          "SYN30",
+          "SYN31",
+          "SYN32"
+        ],
+        "pool": "static"
+      },
+      {
+        "date": "2020-09-09",
+        "missing": [
+          "SYN29",
+          "SYN30",
+          "SYN31",
+          "SYN32"
+        ],
+        "pool": "static"
+      },
+      {
+        "date": "2020-09-10",
+        "missing": [
+          "SYN29",
+          "SYN30",
+          "SYN31",
+          "SYN32"
+        ],
+        "pool": "static"
+      },
+      {
+        "date": "2020-09-11",
+        "missing": [
+          "SYN29",
+          "SYN30",
+          "SYN31",
+          "SYN32"
+        ],
+        "pool": "static"
+      },
+      {
+        "date": "2020-09-14",
+        "missing": [
+          "SYN29",
+          "SYN30",
+          "SYN31",
+          "SYN32"
+        ],
+        "pool": "static"
+      },
+      {
+        "date": "2020-09-15",
+        "missing": [
+          "SYN29",
+          "SYN30",
+          "SYN31",
+          "SYN32"
+        ],
+        "pool": "static"
+      },
+      {
+        "date": "2020-09-16",
+        "missing": [
+          "SYN29",
+          "SYN30",
+          "SYN31",
+          "SYN32"
+        ],
+        "pool": "static"
+      },
+      {
+        "date": "2020-09-17",
+        "missing": [
+          "SYN29",
+          "SYN30",
+          "SYN31",
+          "SYN32"
+        ],
+        "pool": "static"
+      },
+      {
+        "date": "2020-09-18",
+        "missing": [
+          "SYN29",
+          "SYN30",
+          "SYN31",
+          "SYN32"
+        ],
+        "pool": "static"
+      },
+      {
+        "date": "2020-09-21",
+        "missing": [
+          "SYN29",
+          "SYN30",
+          "SYN31",
+          "SYN32"
+        ],
+        "pool": "static"
+      },
+      {
+        "date": "2020-09-22",
+        "missing": [
+          "SYN29",
+          "SYN30",
+          "SYN31",
+          "SYN32"
+        ],
+        "pool": "static"
+      },
+      {
+        "date": "2020-09-23",
+        "missing": [
+          "SYN29",
+          "SYN30",
+          "SYN31",
+          "SYN32"
+        ],
+        "pool": "static"
+      },
+      {
+        "date": "2020-09-24",
+        "missing": [
+          "SYN29",
+          "SYN30",
+          "SYN31",
+          "SYN32"
+        ],
+        "pool": "static"
+      },
+      {
+        "date": "2020-09-25",
+        "missing": [
+          "SYN29",
+          "SYN30",
+          "SYN31",
+          "SYN32"
+        ],
+        "pool": "static"
+      },
+      {
+        "date": "2020-09-28",
+        "missing": [
+          "SYN29",
+          "SYN30",
+          "SYN31",
+          "SYN32"
+        ],
+        "pool": "static"
+      },
+      {
+        "date": "2020-09-29",
+        "missing": [
+          "SYN29",
+          "SYN30",
+          "SYN31",
+          "SYN32"
+        ],
+        "pool": "static"
+      },
+      {
+        "date": "2020-09-30",
+        "missing": [
+          "SYN29",
+          "SYN30",
+          "SYN31",
+          "SYN32"
+        ],
+        "pool": "static"
+      },
+      {
+        "date": "2020-10-01",
+        "missing": [
+          "SYN29",
+          "SYN30",
+          "SYN31",
+          "SYN32"
+        ],
+        "pool": "static"
+      },
+      {
+        "date": "2020-10-02",
+        "missing": [
+          "SYN29",
+          "SYN30",
+          "SYN31",
+          "SYN32"
+        ],
+        "pool": "static"
+      },
+      {
+        "date": "2020-10-05",
+        "missing": [
+          "SYN29",
+          "SYN30",
+          "SYN31",
+          "SYN32"
+        ],
+        "pool": "static"
+      },
+      {
+        "date": "2020-10-06",
+        "missing": [
+          "SYN29",
+          "SYN30",
+          "SYN31",
+          "SYN32"
+        ],
+        "pool": "static"
+      },
+      {
+        "date": "2020-10-07",
+        "missing": [
+          "SYN29",
+          "SYN30",
+          "SYN31",
+          "SYN32"
+        ],
+        "pool": "static"
+      },
+      {
+        "date": "2020-10-08",
+        "missing": [
+          "SYN29",
+          "SYN30",
+          "SYN31",
+          "SYN32"
+        ],
+        "pool": "static"
+      },
+      {
+        "date": "2020-10-09",
+        "missing": [
+          "SYN29",
+          "SYN30",
+          "SYN31",
+          "SYN32"
+        ],
+        "pool": "static"
+      },
+      {
+        "date": "2020-10-12",
+        "missing": [
+          "SYN29",
+          "SYN30",
+          "SYN31",
+          "SYN32"
+        ],
+        "pool": "static"
+      },
+      {
+        "date": "2020-10-13",
+        "missing": [
+          "SYN29",
+          "SYN30",
+          "SYN31",
+          "SYN32"
+        ],
+        "pool": "static"
+      },
+      {
+        "date": "2020-10-14",
+        "missing": [
+          "SYN29",
+          "SYN30",
+          "SYN31",
+          "SYN32"
+        ],
+        "pool": "static"
+      },
+      {
+        "date": "2020-10-15",
+        "missing": [
+          "SYN29",
+          "SYN30",
+          "SYN31",
+          "SYN32"
+        ],
+        "pool": "static"
+      },
+      {
+        "date": "2020-10-16",
+        "missing": [
+          "SYN29",
+          "SYN30",
+          "SYN31",
+          "SYN32"
+        ],
+        "pool": "static"
+      },
+      {
+        "date": "2020-10-19",
+        "missing": [
+          "SYN29",
+          "SYN30",
+          "SYN31",
+          "SYN32"
+        ],
+        "pool": "static"
+      },
+      {
+        "date": "2020-10-20",
+        "missing": [
+          "SYN29",
+          "SYN30",
+          "SYN31",
+          "SYN32"
+        ],
+        "pool": "static"
+      },
+      {
+        "date": "2020-10-21",
+        "missing": [
+          "SYN29",
+          "SYN30",
+          "SYN31",
+          "SYN32"
+        ],
+        "pool": "static"
+      },
+      {
+        "date": "2020-10-22",
+        "missing": [
+          "SYN29",
+          "SYN30",
+          "SYN31",
+          "SYN32"
+        ],
+        "pool": "static"
+      },
+      {
+        "date": "2020-10-23",
+        "missing": [
+          "SYN29",
+          "SYN30",
+          "SYN31",
+          "SYN32"
+        ],
+        "pool": "static"
+      },
+      {
+        "date": "2020-10-26",
+        "missing": [
+          "SYN29",
+          "SYN30",
+          "SYN31",
+          "SYN32"
+        ],
+        "pool": "static"
+      },
+      {
+        "date": "2020-10-27",
+        "missing": [
+          "SYN29",
+          "SYN30",
+          "SYN31",
+          "SYN32"
+        ],
+        "pool": "static"
+      },
+      {
+        "date": "2020-10-28",
+        "missing": [
+          "SYN29",
+          "SYN30",
+          "SYN31",
+          "SYN32"
+        ],
+        "pool": "static"
+      },
+      {
+        "date": "2020-10-29",
+        "missing": [
+          "SYN29",
+          "SYN30",
+          "SYN31",
+          "SYN32"
+        ],
+        "pool": "static"
+      },
+      {
+        "date": "2020-10-30",
+        "missing": [
+          "SYN29",
+          "SYN30",
+          "SYN31",
+          "SYN32"
+        ],
+        "pool": "static"
+      },
+      {
+        "date": "2021-06-01",
+        "missing": [
+          "SYN37",
+          "SYN38"
+        ],
+        "pool": "static"
+      },
+      {
+        "date": "2021-06-02",
+        "missing": [
+          "SYN37",
+          "SYN38"
+        ],
+        "pool": "static"
+      },
+      {
+        "date": "2021-06-03",
+        "missing": [
+          "SYN37",
+          "SYN38"
+        ],
+        "pool": "static"
+      },
+      {
+        "date": "2021-06-04",
+        "missing": [
+          "SYN37",
+          "SYN38"
+        ],
+        "pool": "static"
+      },
+      {
+        "date": "2021-06-07",
+        "missing": [
+          "SYN37",
+          "SYN38"
+        ],
+        "pool": "static"
+      },
+      {
+        "date": "2021-06-08",
+        "missing": [
+          "SYN37",
+          "SYN38"
+        ],
+        "pool": "static"
+      },
+      {
+        "date": "2021-06-09",
+        "missing": [
+          "SYN37",
+          "SYN38"
+        ],
+        "pool": "static"
+      },
+      {
+        "date": "2021-06-10",
+        "missing": [
+          "SYN37",
+          "SYN38"
+        ],
+        "pool": "static"
+      },
+      {
+        "date": "2021-06-11",
+        "missing": [
+          "SYN37",
+          "SYN38"
+        ],
+        "pool": "static"
+      },
+      {
+        "date": "2021-06-14",
+        "missing": [
+          "SYN37",
+          "SYN38"
+        ],
+        "pool": "static"
+      },
+      {
+        "date": "2021-06-15",
+        "missing": [
+          "SYN37",
+          "SYN38"
+        ],
+        "pool": "static"
+      },
+      {
+        "date": "2021-06-16",
+        "missing": [
+          "SYN37",
+          "SYN38"
+        ],
+        "pool": "static"
+      },
+      {
+        "date": "2021-06-17",
+        "missing": [
+          "SYN37",
+          "SYN38"
+        ],
+        "pool": "static"
+      },
+      {
+        "date": "2021-06-18",
+        "missing": [
+          "SYN37",
+          "SYN38"
+        ],
+        "pool": "static"
+      },
+      {
+        "date": "2021-06-21",
+        "missing": [
+          "SYN37",
+          "SYN38"
+        ],
+        "pool": "static"
+      },
+      {
+        "date": "2021-06-22",
+        "missing": [
+          "SYN37",
+          "SYN38"
+        ],
+        "pool": "static"
+      },
+      {
+        "date": "2021-06-23",
+        "missing": [
+          "SYN37",
+          "SYN38"
+        ],
+        "pool": "static"
+      },
+      {
+        "date": "2021-06-24",
+        "missing": [
+          "SYN37",
+          "SYN38"
+        ],
+        "pool": "static"
+      },
+      {
+        "date": "2021-06-25",
+        "missing": [
+          "SYN37",
+          "SYN38"
+        ],
+        "pool": "static"
+      },
+      {
+        "date": "2021-06-28",
+        "missing": [
+          "SYN37",
+          "SYN38"
+        ],
+        "pool": "static"
+      },
+      {
+        "date": "2021-06-29",
+        "missing": [
+          "SYN37",
+          "SYN38"
+        ],
+        "pool": "static"
+      },
+      {
+        "date": "2021-06-30",
+        "missing": [
+          "SYN37",
+          "SYN38"
+        ],
+        "pool": "static"
+      },
+      {
+        "date": "2021-07-01",
+        "missing": [
+          "SYN37",
+          "SYN38"
+        ],
+        "pool": "static"
+      },
+      {
+        "date": "2021-07-02",
+        "missing": [
+          "SYN37",
+          "SYN38"
+        ],
+        "pool": "static"
+      },
+      {
+        "date": "2021-07-05",
+        "missing": [
+          "SYN37",
+          "SYN38"
+        ],
+        "pool": "static"
+      },
+      {
+        "date": "2021-07-06",
+        "missing": [
+          "SYN37",
+          "SYN38"
+        ],
+        "pool": "static"
+      },
+      {
+        "date": "2021-07-07",
+        "missing": [
+          "SYN37",
+          "SYN38"
+        ],
+        "pool": "static"
+      },
+      {
+        "date": "2021-07-08",
+        "missing": [
+          "SYN37",
+          "SYN38"
+        ],
+        "pool": "static"
+      },
+      {
+        "date": "2021-07-09",
+        "missing": [
+          "SYN37",
+          "SYN38"
+        ],
+        "pool": "static"
+      },
+      {
+        "date": "2021-07-12",
+        "missing": [
+          "SYN37",
+          "SYN38"
+        ],
+        "pool": "static"
+      },
+      {
+        "date": "2021-07-13",
+        "missing": [
+          "SYN37",
+          "SYN38"
+        ],
+        "pool": "static"
+      },
+      {
+        "date": "2021-07-14",
+        "missing": [
+          "SYN37",
+          "SYN38"
+        ],
+        "pool": "static"
+      },
+      {
+        "date": "2021-07-15",
+        "missing": [
+          "SYN37",
+          "SYN38"
+        ],
+        "pool": "static"
+      },
+      {
+        "date": "2021-07-16",
+        "missing": [
+          "SYN37",
+          "SYN38"
+        ],
+        "pool": "static"
+      },
+      {
+        "date": "2021-07-19",
+        "missing": [
+          "SYN37",
+          "SYN38"
+        ],
+        "pool": "static"
+      },
+      {
+        "date": "2021-07-20",
+        "missing": [
+          "SYN37",
+          "SYN38"
+        ],
+        "pool": "static"
+      },
+      {
+        "date": "2021-07-21",
+        "missing": [
+          "SYN37",
+          "SYN38"
+        ],
+        "pool": "static"
+      },
+      {
+        "date": "2021-07-22",
+        "missing": [
+          "SYN37",
+          "SYN38"
+        ],
+        "pool": "static"
+      },
+      {
+        "date": "2021-07-23",
+        "missing": [
+          "SYN37",
+          "SYN38"
+        ],
+        "pool": "static"
+      },
+      {
+        "date": "2021-07-26",
+        "missing": [
+          "SYN37",
+          "SYN38"
+        ],
+        "pool": "static"
+      },
+      {
+        "date": "2021-07-27",
+        "missing": [
+          "SYN37",
+          "SYN38"
+        ],
+        "pool": "static"
+      },
+      {
+        "date": "2021-07-28",
+        "missing": [
+          "SYN37",
+          "SYN38"
+        ],
+        "pool": "static"
+      },
+      {
+        "date": "2021-07-29",
+        "missing": [
+          "SYN37",
+          "SYN38"
+        ],
+        "pool": "static"
+      },
+      {
+        "date": "2021-07-30",
+        "missing": [
+          "SYN37",
+          "SYN38"
+        ],
+        "pool": "static"
+      },
+      {
+        "date": "2021-08-02",
+        "missing": [
+          "SYN37",
+          "SYN38"
+        ],
+        "pool": "static"
+      },
+      {
+        "date": "2021-08-03",
+        "missing": [
+          "SYN37",
+          "SYN38"
+        ],
+        "pool": "static"
+      },
+      {
+        "date": "2021-08-04",
+        "missing": [
+          "SYN37",
+          "SYN38"
+        ],
+        "pool": "static"
+      },
+      {
+        "date": "2021-08-05",
+        "missing": [
+          "SYN37",
+          "SYN38"
+        ],
+        "pool": "static"
+      },
+      {
+        "date": "2021-08-06",
+        "missing": [
+          "SYN37",
+          "SYN38"
+        ],
+        "pool": "static"
+      },
+      {
+        "date": "2021-08-09",
+        "missing": [
+          "SYN37",
+          "SYN38"
+        ],
+        "pool": "static"
+      },
+      {
+        "date": "2021-08-10",
+        "missing": [
+          "SYN37",
+          "SYN38"
+        ],
+        "pool": "static"
+      },
+      {
+        "date": "2021-08-11",
+        "missing": [
+          "SYN37",
+          "SYN38"
+        ],
+        "pool": "static"
+      },
+      {
+        "date": "2021-08-12",
+        "missing": [
+          "SYN37",
+          "SYN38"
+        ],
+        "pool": "static"
+      },
+      {
+        "date": "2021-08-13",
+        "missing": [
+          "SYN37",
+          "SYN38"
+        ],
+        "pool": "static"
+      },
+      {
+        "date": "2021-08-16",
+        "missing": [
+          "SYN37",
+          "SYN38"
+        ],
+        "pool": "static"
+      },
+      {
+        "date": "2021-08-17",
+        "missing": [
+          "SYN37",
+          "SYN38"
+        ],
+        "pool": "static"
+      },
+      {
+        "date": "2021-08-18",
+        "missing": [
+          "SYN37",
+          "SYN38"
+        ],
+        "pool": "static"
+      },
+      {
+        "date": "2021-08-19",
+        "missing": [
+          "SYN37",
+          "SYN38"
+        ],
+        "pool": "static"
+      },
+      {
+        "date": "2021-08-20",
+        "missing": [
+          "SYN37",
+          "SYN38"
+        ],
+        "pool": "static"
+      },
+      {
+        "date": "2021-08-23",
+        "missing": [
+          "SYN37",
+          "SYN38"
+        ],
+        "pool": "static"
+      },
+      {
+        "date": "2021-08-24",
+        "missing": [
+          "SYN37",
+          "SYN38"
+        ],
+        "pool": "static"
+      },
+      {
+        "date": "2021-08-25",
+        "missing": [
+          "SYN37",
+          "SYN38"
+        ],
+        "pool": "static"
+      },
+      {
+        "date": "2021-08-26",
+        "missing": [
+          "SYN37",
+          "SYN38"
+        ],
+        "pool": "static"
+      },
+      {
+        "date": "2021-08-27",
+        "missing": [
+          "SYN37",
+          "SYN38"
+        ],
+        "pool": "static"
+      },
+      {
+        "date": "2021-08-30",
+        "missing": [
+          "SYN37",
+          "SYN38"
+        ],
+        "pool": "static"
+      },
+      {
+        "date": "2021-08-31",
+        "missing": [
+          "SYN37",
+          "SYN38"
+        ],
+        "pool": "static"
+      },
+      {
+        "date": "2021-09-01",
+        "missing": [
+          "SYN37",
+          "SYN38"
+        ],
+        "pool": "static"
+      },
+      {
+        "date": "2021-09-02",
+        "missing": [
+          "SYN37",
+          "SYN38"
+        ],
+        "pool": "static"
+      },
+      {
+        "date": "2021-09-03",
+        "missing": [
+          "SYN37",
+          "SYN38"
+        ],
+        "pool": "static"
+      },
+      {
+        "date": "2021-09-06",
+        "missing": [
+          "SYN37",
+          "SYN38"
+        ],
+        "pool": "static"
+      },
+      {
+        "date": "2021-09-07",
+        "missing": [
+          "SYN37",
+          "SYN38"
+        ],
+        "pool": "static"
+      },
+      {
+        "date": "2021-09-08",
+        "missing": [
+          "SYN37",
+          "SYN38"
+        ],
+        "pool": "static"
+      },
+      {
+        "date": "2021-09-09",
+        "missing": [
+          "SYN37",
+          "SYN38"
+        ],
+        "pool": "static"
+      },
+      {
+        "date": "2021-09-10",
+        "missing": [
+          "SYN37",
+          "SYN38"
+        ],
+        "pool": "static"
+      },
+      {
+        "date": "2021-09-13",
+        "missing": [
+          "SYN37",
+          "SYN38"
+        ],
+        "pool": "static"
+      },
+      {
+        "date": "2021-09-14",
+        "missing": [
+          "SYN37",
+          "SYN38"
+        ],
+        "pool": "static"
+      },
+      {
+        "date": "2021-09-15",
+        "missing": [
+          "SYN37",
+          "SYN38"
+        ],
+        "pool": "static"
+      },
+      {
+        "date": "2021-09-16",
+        "missing": [
+          "SYN37",
+          "SYN38"
+        ],
+        "pool": "static"
+      },
+      {
+        "date": "2021-09-17",
+        "missing": [
+          "SYN37",
+          "SYN38"
+        ],
+        "pool": "static"
+      },
+      {
+        "date": "2021-09-20",
+        "missing": [
+          "SYN37",
+          "SYN38"
+        ],
+        "pool": "static"
+      },
+      {
+        "date": "2021-09-21",
+        "missing": [
+          "SYN37",
+          "SYN38"
+        ],
+        "pool": "static"
+      },
+      {
+        "date": "2021-09-22",
+        "missing": [
+          "SYN37",
+          "SYN38"
+        ],
+        "pool": "static"
+      },
+      {
+        "date": "2021-09-23",
+        "missing": [
+          "SYN37",
+          "SYN38"
+        ],
+        "pool": "static"
+      },
+      {
+        "date": "2021-09-24",
+        "missing": [
+          "SYN37",
+          "SYN38"
+        ],
+        "pool": "static"
+      },
+      {
+        "date": "2021-09-27",
+        "missing": [
+          "SYN37",
+          "SYN38"
+        ],
+        "pool": "static"
+      },
+      {
+        "date": "2021-09-28",
+        "missing": [
+          "SYN37",
+          "SYN38"
+        ],
+        "pool": "static"
+      },
+      {
+        "date": "2021-09-29",
+        "missing": [
+          "SYN37",
+          "SYN38"
+        ],
+        "pool": "static"
+      },
+      {
+        "date": "2021-09-30",
+        "missing": [
+          "SYN37",
+          "SYN38"
+        ],
+        "pool": "static"
+      },
+      {
+        "date": "2021-10-01",
+        "missing": [
+          "SYN37",
+          "SYN38"
+        ],
+        "pool": "static"
+      },
+      {
+        "date": "2021-10-04",
+        "missing": [
+          "SYN37",
+          "SYN38"
+        ],
+        "pool": "static"
+      },
+      {
+        "date": "2021-10-05",
+        "missing": [
+          "SYN37",
+          "SYN38"
+        ],
+        "pool": "static"
+      },
+      {
+        "date": "2021-10-06",
+        "missing": [
+          "SYN37",
+          "SYN38"
+        ],
+        "pool": "static"
+      },
+      {
+        "date": "2021-10-07",
+        "missing": [
+          "SYN37",
+          "SYN38"
+        ],
+        "pool": "static"
+      },
+      {
+        "date": "2021-10-08",
+        "missing": [
+          "SYN37",
+          "SYN38"
+        ],
+        "pool": "static"
+      },
+      {
+        "date": "2021-10-11",
+        "missing": [
+          "SYN37",
+          "SYN38"
+        ],
+        "pool": "static"
+      },
+      {
+        "date": "2021-10-12",
+        "missing": [
+          "SYN37",
+          "SYN38"
+        ],
+        "pool": "static"
+      },
+      {
+        "date": "2021-10-13",
+        "missing": [
+          "SYN37",
+          "SYN38"
+        ],
+        "pool": "static"
+      },
+      {
+        "date": "2021-10-14",
+        "missing": [
+          "SYN37",
+          "SYN38"
+        ],
+        "pool": "static"
+      },
+      {
+        "date": "2021-10-15",
+        "missing": [
+          "SYN37",
+          "SYN38"
+        ],
+        "pool": "static"
+      },
+      {
+        "date": "2021-10-18",
+        "missing": [
+          "SYN37",
+          "SYN38"
+        ],
+        "pool": "static"
+      },
+      {
+        "date": "2021-10-19",
+        "missing": [
+          "SYN37",
+          "SYN38"
+        ],
+        "pool": "static"
+      },
+      {
+        "date": "2021-10-20",
+        "missing": [
+          "SYN37",
+          "SYN38"
+        ],
+        "pool": "static"
+      },
+      {
+        "date": "2021-10-21",
+        "missing": [
+          "SYN37",
+          "SYN38"
+        ],
+        "pool": "static"
+      },
+      {
+        "date": "2021-10-22",
+        "missing": [
+          "SYN37",
+          "SYN38"
+        ],
+        "pool": "static"
+      },
+      {
+        "date": "2021-10-25",
+        "missing": [
+          "SYN37",
+          "SYN38"
+        ],
+        "pool": "static"
+      },
+      {
+        "date": "2021-10-26",
+        "missing": [
+          "SYN37",
+          "SYN38"
+        ],
+        "pool": "static"
+      },
+      {
+        "date": "2021-10-27",
+        "missing": [
+          "SYN37",
+          "SYN38"
+        ],
+        "pool": "static"
+      },
+      {
+        "date": "2021-10-28",
+        "missing": [
+          "SYN37",
+          "SYN38"
+        ],
+        "pool": "static"
+      },
+      {
+        "date": "2021-10-29",
+        "missing": [
+          "SYN37",
+          "SYN38"
+        ],
+        "pool": "static"
+      },
+      {
+        "date": "2021-11-01",
+        "missing": [
+          "SYN37",
+          "SYN38"
+        ],
+        "pool": "static"
+      },
+      {
+        "date": "2021-11-02",
+        "missing": [
+          "SYN37",
+          "SYN38"
+        ],
+        "pool": "static"
+      },
+      {
+        "date": "2021-11-03",
+        "missing": [
+          "SYN37",
+          "SYN38"
+        ],
+        "pool": "static"
+      },
+      {
+        "date": "2021-11-04",
+        "missing": [
+          "SYN37",
+          "SYN38"
+        ],
+        "pool": "static"
+      },
+      {
+        "date": "2021-11-05",
+        "missing": [
+          "SYN37",
+          "SYN38"
+        ],
+        "pool": "static"
+      },
+      {
+        "date": "2021-11-08",
+        "missing": [
+          "SYN37",
+          "SYN38"
+        ],
+        "pool": "static"
+      },
+      {
+        "date": "2021-11-09",
+        "missing": [
+          "SYN37",
+          "SYN38"
+        ],
+        "pool": "static"
+      },
+      {
+        "date": "2021-11-10",
+        "missing": [
+          "SYN37",
+          "SYN38"
+        ],
+        "pool": "static"
+      },
+      {
+        "date": "2021-11-11",
+        "missing": [
+          "SYN37",
+          "SYN38"
+        ],
+        "pool": "static"
+      },
+      {
+        "date": "2021-11-12",
+        "missing": [
+          "SYN37",
+          "SYN38"
+        ],
+        "pool": "static"
+      },
+      {
+        "date": "2021-11-15",
+        "missing": [
+          "SYN37",
+          "SYN38"
+        ],
+        "pool": "static"
+      },
+      {
+        "date": "2021-11-16",
+        "missing": [
+          "SYN37",
+          "SYN38"
+        ],
+        "pool": "static"
+      },
+      {
+        "date": "2021-11-17",
+        "missing": [
+          "SYN37",
+          "SYN38"
+        ],
+        "pool": "static"
+      },
+      {
+        "date": "2021-11-18",
+        "missing": [
+          "SYN37",
+          "SYN38"
+        ],
+        "pool": "static"
+      },
+      {
+        "date": "2021-11-19",
+        "missing": [
+          "SYN37",
+          "SYN38"
+        ],
+        "pool": "static"
+      },
+      {
+        "date": "2021-11-22",
+        "missing": [
+          "SYN37",
+          "SYN38"
+        ],
+        "pool": "static"
+      },
+      {
+        "date": "2021-11-23",
+        "missing": [
+          "SYN37",
+          "SYN38"
+        ],
+        "pool": "static"
+      },
+      {
+        "date": "2021-11-24",
+        "missing": [
+          "SYN37",
+          "SYN38"
+        ],
+        "pool": "static"
+      },
+      {
+        "date": "2021-11-25",
+        "missing": [
+          "SYN37",
+          "SYN38"
+        ],
+        "pool": "static"
+      },
+      {
+        "date": "2021-11-26",
+        "missing": [
+          "SYN37",
+          "SYN38"
+        ],
+        "pool": "static"
+      },
+      {
+        "date": "2021-11-29",
+        "missing": [
+          "SYN37",
+          "SYN38"
+        ],
+        "pool": "static"
+      },
+      {
+        "date": "2021-11-30",
+        "missing": [
+          "SYN37",
+          "SYN38"
+        ],
+        "pool": "static"
+      },
+      {
+        "date": "2021-12-01",
+        "missing": [
+          "SYN37",
+          "SYN38"
+        ],
+        "pool": "static"
+      },
+      {
+        "date": "2021-12-02",
+        "missing": [
+          "SYN37",
+          "SYN38"
+        ],
+        "pool": "static"
+      },
+      {
+        "date": "2021-12-03",
+        "missing": [
+          "SYN37",
+          "SYN38"
+        ],
+        "pool": "static"
+      },
+      {
+        "date": "2021-12-06",
+        "missing": [
+          "SYN37",
+          "SYN38"
+        ],
+        "pool": "static"
+      },
+      {
+        "date": "2021-12-07",
+        "missing": [
+          "SYN37",
+          "SYN38"
+        ],
+        "pool": "static"
+      },
+      {
+        "date": "2021-12-08",
+        "missing": [
+          "SYN37",
+          "SYN38"
+        ],
+        "pool": "static"
+      },
+      {
+        "date": "2021-12-09",
+        "missing": [
+          "SYN37",
+          "SYN38"
+        ],
+        "pool": "static"
+      },
+      {
+        "date": "2021-12-10",
+        "missing": [
+          "SYN37",
+          "SYN38"
+        ],
+        "pool": "static"
+      },
+      {
+        "date": "2021-12-13",
+        "missing": [
+          "SYN37",
+          "SYN38"
+        ],
+        "pool": "static"
+      },
+      {
+        "date": "2021-12-14",
+        "missing": [
+          "SYN37",
+          "SYN38"
+        ],
+        "pool": "static"
+      },
+      {
+        "date": "2021-12-15",
+        "missing": [
+          "SYN37",
+          "SYN38"
+        ],
+        "pool": "static"
+      },
+      {
+        "date": "2021-12-16",
+        "missing": [
+          "SYN37",
+          "SYN38"
+        ],
+        "pool": "static"
+      },
+      {
+        "date": "2021-12-17",
+        "missing": [
+          "SYN37",
+          "SYN38"
+        ],
+        "pool": "static"
+      },
+      {
+        "date": "2021-12-20",
+        "missing": [
+          "SYN37",
+          "SYN38"
+        ],
+        "pool": "static"
+      },
+      {
+        "date": "2021-12-21",
+        "missing": [
+          "SYN37",
+          "SYN38"
+        ],
+        "pool": "static"
+      },
+      {
+        "date": "2021-12-22",
+        "missing": [
+          "SYN37",
+          "SYN38"
+        ],
+        "pool": "static"
+      },
+      {
+        "date": "2021-12-23",
+        "missing": [
+          "SYN37",
+          "SYN38"
+        ],
+        "pool": "static"
+      },
+      {
+        "date": "2021-12-24",
+        "missing": [
+          "SYN37",
+          "SYN38"
+        ],
+        "pool": "static"
+      },
+      {
+        "date": "2021-12-27",
+        "missing": [
+          "SYN37",
+          "SYN38"
+        ],
+        "pool": "static"
+      },
+      {
+        "date": "2021-12-28",
+        "missing": [
+          "SYN37",
+          "SYN38"
+        ],
+        "pool": "static"
+      },
+      {
+        "date": "2021-12-29",
+        "missing": [
+          "SYN37",
+          "SYN38"
+        ],
+        "pool": "static"
+      },
+      {
+        "date": "2021-12-30",
+        "missing": [
+          "SYN37",
+          "SYN38"
+        ],
+        "pool": "static"
+      },
+      {
+        "date": "2021-12-31",
+        "missing": [
+          "SYN37",
+          "SYN38"
+        ],
+        "pool": "static"
+      }
+    ],
+    "n_missing_member_days": 372
+  },
+  "delisting_returns_included": "unknown",
+  "formula_version": "SPEC 1.0.0 §7",
+  "input_hashes": {
+    "manifest.json": "e155579545c53e6a865cc09af0b1d894ae66aeb182939885cf05aa10cbeab5ea",
+    "returns.csv": "0444a1addf5db2d051b38fc2f14c09ef4cc673054652945dcf3106d9aa35f02c",
+    "universe_membership.csv": "34fafcf32675fc666774ce3baf16f9d0d678ccb74bf8887f88baaf70c8dc5e3c"
+  },
+  "membership_summary": {
+    "first_valid_from": "2020-01-01",
+    "last_valid_from": "2021-06-01",
+    "n_add": 40,
+    "n_delist": 6,
+    "n_events": 74,
+    "n_intervals": 50,
+    "n_reentry": 10,
+    "n_remove": 18,
+    "n_symbols": 40
+  },
+  "n_trading_days": 523,
+  "pit_metrics": {
+    "annualisation_days": 252,
+    "cagr": 0.07879629743308048,
+    "cumulative_return": 0.17047576031678324,
+    "n_trading_days": 523,
+    "wealth": 1.1704757603167832
+  },
+  "return_basis": "total_return",
+  "schema": "universeghost.report/v1",
+  "snapshot_date": "2021-01-04",
+  "static_metrics": {
+    "annualisation_days": 252,
+    "cagr": 0.06245965754874239,
+    "cumulative_return": 0.1339888180844524,
+    "n_trading_days": 523,
+    "wealth": 1.1339888180844524
+  },
+  "total_log_wealth_gap": -0.031668954245139574,
+  "warnings": [
+    "INCOMPLETE: under the strict missing-data policy, member-days without a return make this analysis incomplete. The figures below are the eligible-member arithmetic only and must not be presented as a completeness-passed conclusion; missing returns were never replaced by 0.",
+    "DELISTING_RETURN_NOT_VERIFIED: the completeness of delisting returns is not verified (no manifest was supplied, or it declares delisting_returns_included as unknown). The results must not be described as complete unbiased returns."
+  ],
+  "waterfall_status": "OK",
+  "wealth_ratio_minus_one": -0.031172744852450363,
+  "window_dates": 523,
+  "zero_wealth_date": null
+}

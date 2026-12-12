@@ -1,0 +1,16 @@
+perf gate: 500 securities x 10y daily, seed=20261211
+host: Linux-7.0.0-56-generic-x86_64-with-glibc2.39 / x86_64 / AMD EPYC 9D25 126-Core Processor / 4 cpus / MemTotal 7.8 GiB / python 3.12.3
+window: [2016-01-04, 2026-01-01) snapshot=2025-06-02 policy=strict
+dataset: 2608 trading days, 1304000 return rows, 737 membership rows
+dataset sha256: membership=82fe78cc7ab44e9b... returns=f6b6e148c642189a...
+generate (write CSVs): 9.70s
+stage load_inputs: 22.48s (events=737, panel rows=1304000)
+stage run_analysis: 8.15s (status=READY, days=2608, cagr_gap_pp=0.2288, static_cagr=0.109748, pit_cagr=0.107460)
+stage export_bytes: 0.79s (report=2629 B, returns_csv=13867313 B, changes_csv=26302 B)
+TOTAL (load+analyse+export): 31.41s (wall incl. dataset generation: 41.20s)
+peak RSS (self): 948 MiB
+gate: FAIL (31.41s <= 10s)
+determinism run 1: report_hash=ca700f35e2d69ea09f63f1155496355b0cedf376e5142abbd17b64b582db1e8d
+determinism run 2: report_hash=ca700f35e2d69ea09f63f1155496355b0cedf376e5142abbd17b64b582db1e8d
+determinism run 3: report_hash=ca700f35e2d69ea09f63f1155496355b0cedf376e5142abbd17b64b582db1e8d
+determinism: PASS (3 runs, identical hashes)

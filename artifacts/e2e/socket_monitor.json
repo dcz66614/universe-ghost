@@ -1,0 +1,8 @@
+{
+  "samples": 50,
+  "external_remote_ips": [],
+  "loopback_remote_ips": [
+    "127.0.0.1"
+  ],
+  "external_socket_owners": []
+}

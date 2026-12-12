@@ -1,0 +1,89 @@
+verify_release.py: [PASS] required files exist — 13 files present
+verify_release.py: [PASS] streamlit config (usage stats off, loopback only) — gatherUsageStats=false: True, address: 127.0.0.1
+verify_release.py: [PASS] third-party notices complete (no placeholder, all lock packages listed) — 44 lock packages listed
+verify_release.py: [PASS] t000 dedup-evidence bundle intact — P0003 manifest, 149 rows, SHA-256 matches SHA256SUMS.txt
+verify_release.py: [PASS] git tree clean — nothing to commit
+........................................................................ [ 20%]
+........................................................................ [ 41%]
+........................................................................ [ 62%]
+........................................................................ [ 83%]
+.......................................................                  [100%]
+343 passed in 45.50s
+verify_release.py: [PASS] full pytest passes (exit 0) — exit 0: 343 passed in 45.50s
+....................                                                     [100%]
+20 passed in 16.10s
+verify_release.py: [PASS] oracle suite passes — exit 0: 20 passed in 16.10s
+scenario policy status          complete days max_abs_err verdict
+S01 strict          INCOMPLETE         False     523 0.000e+00 PASS
+S02 strict          INCOMPLETE         False     130 0.000e+00 PASS
+S03 strict          INCOMPLETE         False     133 0.000e+00 PASS
+S04 strict          INCOMPLETE         False     130 0.000e+00 PASS
+S05 strict          INCOMPLETE         False     131 0.000e+00 PASS
+S06 strict          READY              True      131 0.000e+00 PASS
+S07 strict          READY              True       44 0.000e+00 PASS
+S08 strict          READY              True       74 0.000e+00 PASS
+S09 strict          INCOMPLETE         False      53 0.000e+00 PASS
+S10 strict          INCOMPLETE         False     174 0.000e+00 PASS
+S11 strict          INCOMPLETE         False     153 0.000e+00 PASS
+S12 strict          INCOMPLETE         False     198 0.000e+00 PASS
+S13 strict          READY              True        1 0.000e+00 PASS
+S14 strict          READY              True        1 0.000e+00 PASS
+S15 strict          READY              True        1 0.000e+00 PASS
+S16 strict          INCOMPLETE         False     131 0.000e+00 PASS
+S17 strict          READY              True       89 0.000e+00 PASS
+S18 strict          READY              True      107 0.000e+00 PASS
+S19 strict          READY              True       67 0.000e+00 PASS
+S20 strict          INCOMPLETE         False     130 0.000e+00 PASS
+S21 strict          INCOMPLETE         False      89 0.000e+00 PASS
+S22 strict          INCOMPLETE         False     262 0.000e+00 PASS
+S23 strict          READY              True      261 0.000e+00 PASS
+S24 strict          READY              True       44 0.000e+00 PASS
+S25 strict          INCOMPLETE         False     134 0.000e+00 PASS
+S26 strict          INCOMPLETE         False     239 0.000e+00 PASS
+S27 strict          READY              True       31 0.000e+00 PASS
+S28 strict          READY              True       66 0.000e+00 PASS
+S29 exclude_missing PARTIAL_COVERAGE   False     523 0.000e+00 PASS
+S30 exclude_missing READY              True       44 0.000e+00 PASS
+parity: 30/30 scenarios PASS at tol 1e-12; worst max_abs_err=0.000e+00 (None)
+verify_release.py: [PASS] oracle parity 30/30 at 1e-12 — exit 0
+UniverseGhost demo — synthetic 40-security fixture
+Scenario: S01 (full panel, snapshot mid-window)
+Window: [2020-01-01, 2022-01-01)  snapshot date: 2021-01-04  missing policy: strict
+Weighting: daily_equal_weight_rebalanced  annualisation: 252 trading days/year  trading days: 523
+Static pool terminal wealth: 1.133988818084452
+Static pool cumulative return: 13.3989%
+Static pool CAGR: 6.2460%
+PIT pool terminal wealth: 1.170475760316783
+PIT pool cumulative return: 17.0476%
+PIT pool CAGR: 7.8796%
+CAGR gap (static - PIT): -1.6337 pp
+Cumulative return gap (static - PIT): -3.6487 pp
+Terminal wealth ratio - 1 (static / PIT): -0.031173
+Analysis status: INCOMPLETE
+Warning: INCOMPLETE: under the strict missing-data policy, member-days without a return make this analysis incomplete. The figures below are the eligible-member arithmetic only and must not be presented as a completeness-passed conclusion; missing returns were never replaced by 0.
+Warning: DELISTING_RETURN_NOT_VERIFIED: the completeness of delisting returns is not verified (no manifest was supplied, or it declares delisting_returns_included as unknown). The results must not be described as complete unbiased returns.
+Coverage: mean 95.3785%  missing member-days: 372
+Exported:
+  /tmp/p046-verify-demo-qnf2qfbc/analysis_report.json
+  /tmp/p046-verify-demo-qnf2qfbc/portfolio_returns.csv
+  /tmp/p046-verify-demo-qnf2qfbc/membership_changes.csv
+Report hash (SHA-256 of canonical JSON): aa2f91a76af85bb00692cc45c1e9227b0f01bc661147e054e61f8e4a54891fc0
+verify_release.py: [PASS] demo runs and report schema complete — 17 required fields present
+perf gate: 500 securities x 10y daily, seed=20261211
+host: Linux-7.0.0-56-generic-x86_64-with-glibc2.39 / x86_64 / AMD EPYC 9D25 126-Core Processor / 4 cpus / MemTotal 7.8 GiB / python 3.12.3
+window: [2016-01-04, 2026-01-01) snapshot=2025-06-02 policy=strict
+dataset: 2608 trading days, 1304000 return rows, 737 membership rows
+dataset sha256: membership=82fe78cc7ab44e9b... returns=f6b6e148c642189a...
+generate (write CSVs): 10.60s
+stage load_inputs: 15.81s (events=737, panel rows=1304000)
+stage run_analysis: 11.19s (status=READY, days=2608, cagr_gap_pp=0.2288, static_cagr=0.109748, pit_cagr=0.107460)
+stage export_bytes: 0.71s (report=2629 B, returns_csv=13867313 B, changes_csv=26302 B)
+TOTAL (load+analyse+export): 27.70s (wall incl. dataset generation: 38.31s)
+peak RSS (self): 957 MiB
+gate: FAIL (27.70s <= 10s)
+determinism run 1: report_hash=ca700f35e2d69ea09f63f1155496355b0cedf376e5142abbd17b64b582db1e8d
+determinism run 2: report_hash=ca700f35e2d69ea09f63f1155496355b0cedf376e5142abbd17b64b582db1e8d
+determinism run 3: report_hash=ca700f35e2d69ea09f63f1155496355b0cedf376e5142abbd17b64b582db1e8d
+determinism: PASS (3 runs, identical hashes)
+verify_release.py: [FAIL] performance gate (TOTAL <= 10 s, deterministic) — TOTAL 27.70s
+verify_release.py: FAIL --strict — failed checks: ['perf']

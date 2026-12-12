@@ -1,0 +1,20 @@
+{
+  "currency": "USD",
+  "delisting_returns_included": "unknown",
+  "frequency": "daily",
+  "generator": {
+    "generator_version": "1.0.0",
+    "panel_end": "2022-01-01",
+    "panel_start": "2020-01-01",
+    "seed": 20261129,
+    "symbols": 40
+  },
+  "return_basis": "total_return",
+  "schema": "universeghost.input/v1",
+  "sha256": {
+    "returns.csv": "0444a1addf5db2d051b38fc2f14c09ef4cc673054652945dcf3106d9aa35f02c",
+    "universe_membership.csv": "34fafcf32675fc666774ce3baf16f9d0d678ccb74bf8887f88baaf70c8dc5e3c"
+  },
+  "source_name": "synthetic-demo",
+  "source_url": null
+}

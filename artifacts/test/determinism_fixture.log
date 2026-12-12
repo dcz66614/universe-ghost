@@ -1,0 +1,4 @@
+fixture S06 run 1: status=DELISTING_RETURN_NOT_VERIFIED report_hash=c1f7c622f0e740631fe6e265cb60bb59d8f942b902ea481df8d733bf6cac77d6
+fixture S06 run 2: status=DELISTING_RETURN_NOT_VERIFIED report_hash=c1f7c622f0e740631fe6e265cb60bb59d8f942b902ea481df8d733bf6cac77d6
+fixture S06 run 3: status=DELISTING_RETURN_NOT_VERIFIED report_hash=c1f7c622f0e740631fe6e265cb60bb59d8f942b902ea481df8d733bf6cac77d6
+fixture determinism: PASS (3 identical hashes)
